@@ -1,0 +1,3 @@
+PyQt6>=6.10.0
+maigret
+pytest>=8.0.0
